@@ -283,6 +283,7 @@
   // Scroll-driven orbital skills showcase
   const skillsTrack = document.getElementById("skills-track");
   const dialProgress = document.getElementById("dial-progress");
+  const stepperFill = document.getElementById("stepper-fill");
   const dialCounter = document.getElementById("dial-counter");
   const dialTitle = document.getElementById("dial-title");
   const orbDesc = document.getElementById("orb-desc");
@@ -290,23 +291,25 @@
   const dialNodes = Array.from(document.querySelectorAll(".dial-node"));
   const stepperItems = Array.from(document.querySelectorAll(".stepper-item"));
   const skillPanels = Array.from(document.querySelectorAll(".skill-panel"));
-  const ARC_LENGTH = Math.PI * 154;
+  const ARC_RADIUS = 160;
+  const ARC_START_DEG = -76;
+  const ARC_END_DEG = 76;
+  const ARC_LENGTH = ((ARC_END_DEG - ARC_START_DEG) / 180) * Math.PI * ARC_RADIUS;
 
   let activeSkillIndex = -1;
 
   function positionDialNodes() {
     const total = dialNodes.length;
-    const cx = 150;
+    const cx = 144;
     const cy = 180;
-    const radius = 154;
-    const startAngle = (-76 * Math.PI) / 180;
-    const endAngle = (76 * Math.PI) / 180;
+    const startAngle = (ARC_START_DEG * Math.PI) / 180;
+    const endAngle = (ARC_END_DEG * Math.PI) / 180;
 
     dialNodes.forEach((node, idx) => {
       const t = total > 1 ? idx / (total - 1) : 0;
       const angle = startAngle + t * (endAngle - startAngle);
-      const x = ((cx + radius * Math.cos(angle)) / 360) * 100;
-      const y = ((cy + radius * Math.sin(angle)) / 360) * 100;
+      const x = ((cx + ARC_RADIUS * Math.cos(angle)) / 360) * 100;
+      const y = ((cy + ARC_RADIUS * Math.sin(angle)) / 360) * 100;
       node.style.left = `${x.toFixed(2)}%`;
       node.style.top = `${y.toFixed(2)}%`;
     });
@@ -317,10 +320,16 @@
     if (!total) return;
 
     const clamped = Math.max(0, Math.min(total - 1, index));
-    const fraction = typeof arcFraction === "number" ? arcFraction : (clamped + 1) / total;
+    const defaultFraction = total > 1 ? clamped / (total - 1) : 1;
+    const fraction = typeof arcFraction === "number" ? Math.max(0, Math.min(1, arcFraction)) : defaultFraction;
 
     if (dialProgress) {
+      dialProgress.style.strokeDasharray = ARC_LENGTH.toFixed(2);
       dialProgress.style.strokeDashoffset = (ARC_LENGTH * (1 - fraction)).toFixed(2);
+    }
+
+    if (stepperFill) {
+      stepperFill.style.width = `${(fraction * 100).toFixed(2)}%`;
     }
 
     if (clamped === activeSkillIndex) return;
@@ -341,18 +350,26 @@
     }
 
     dialNodes.forEach((node, i) => {
-      node.classList.toggle("is-active", i === clamped);
+      const isActive = i === clamped;
+      node.classList.toggle("is-active", isActive);
       node.classList.toggle("is-passed", i < clamped);
+      node.setAttribute("aria-selected", String(isActive));
     });
 
     stepperItems.forEach((item, i) => {
-      item.classList.toggle("is-active", i === clamped);
+      const isActive = i === clamped;
+      item.classList.toggle("is-active", isActive);
       item.classList.toggle("is-passed", i < clamped);
+      item.setAttribute("aria-selected", String(isActive));
     });
 
     skillPanels.forEach((p, i) => {
       p.classList.toggle("is-active", i === clamped);
     });
+
+    if (window.innerWidth <= 960 && stepperItems[clamped]) {
+      stepperItems[clamped].scrollIntoView({ behavior: "smooth", block: "nearest", inline: "center" });
+    }
   }
 
   function updateSkillsFromScroll() {
@@ -365,8 +382,7 @@
     const progress = Math.max(0, Math.min(1, -rect.top / scrollable));
     const total = skillPanels.length;
     const index = Math.min(total - 1, Math.floor(progress * total));
-    const arc = Math.max(1 / total, progress);
-    setActiveSkill(index, arc);
+    setActiveSkill(index, progress);
   }
 
   function jumpToSkill(index) {
@@ -374,9 +390,10 @@
     if (skillsTrack && window.innerWidth > 960) {
       const trackTop = skillsTrack.getBoundingClientRect().top + window.scrollY;
       const scrollable = skillsTrack.offsetHeight - window.innerHeight;
-      const targetProgress = (index + 0.35) / total;
+      const targetProgress = total > 1 ? (index + 0.5) / total : 0;
+      const clampedProgress = index === 0 ? 0 : index === total - 1 ? 1 : targetProgress;
       window.scrollTo({
-        top: trackTop + scrollable * targetProgress,
+        top: trackTop + scrollable * clampedProgress,
         behavior: "smooth"
       });
     } else {
@@ -385,7 +402,7 @@
   }
 
   positionDialNodes();
-  setActiveSkill(0, 1 / (skillPanels.length || 8));
+  setActiveSkill(0, 0);
 
   dialNodes.forEach((node) => {
     node.addEventListener("click", () => {
@@ -401,6 +418,7 @@
 
   window.addEventListener("scroll", updateSkillsFromScroll, { passive: true });
   window.addEventListener("resize", updateSkillsFromScroll);
+  window.addEventListener("load", updateSkillsFromScroll);
 
   syncHeaderState();
   resizeCanvas();
