@@ -147,6 +147,112 @@
     new ResizeObserver(updateTargetFromScroll).observe(document.body);
   }
 
+  const filterButtons = document.querySelectorAll(".filter-btn");
+  const projectCards = document.querySelectorAll(".project-card");
+
+  filterButtons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const filter = btn.dataset.filter;
+      filterButtons.forEach((b) => b.classList.toggle("is-active", b === btn));
+
+      projectCards.forEach((card) => {
+        const match = filter === "all" || card.dataset.category === filter;
+        card.classList.toggle("is-hidden", !match);
+      });
+
+      updateTargetFromScroll();
+    });
+  });
+
+  // Smart interactive header visibility
+  const header = document.getElementById("site-header");
+  const hoverZone = document.querySelector(".header-hover-zone");
+  let isPointerInTopZone = false;
+  let hideHeaderTimer = null;
+
+  function syncHeaderState() {
+    if (!header) return;
+    const scrolled = window.scrollY >= 40;
+    header.classList.toggle("is-scrolled", scrolled);
+
+    if (!scrolled || isPointerInTopZone || header.matches(":focus-within")) {
+      clearTimeout(hideHeaderTimer);
+      header.classList.remove("is-hidden");
+    } else {
+      header.classList.add("is-hidden");
+    }
+  }
+
+  function scheduleHideIfNeeded() {
+    clearTimeout(hideHeaderTimer);
+    hideHeaderTimer = setTimeout(() => {
+      if (!isPointerInTopZone && window.scrollY >= 40 && header && !header.matches(":focus-within")) {
+        header.classList.add("is-hidden");
+      }
+    }, 220);
+  }
+
+  window.addEventListener("scroll", syncHeaderState, { passive: true });
+
+  window.addEventListener(
+    "mousemove",
+    (e) => {
+      const nearTop = e.clientY <= 84;
+      if (nearTop !== isPointerInTopZone) {
+        isPointerInTopZone = nearTop;
+        if (isPointerInTopZone) {
+          syncHeaderState();
+        } else {
+          scheduleHideIfNeeded();
+        }
+      }
+    },
+    { passive: true }
+  );
+
+  if (hoverZone) {
+    hoverZone.addEventListener("mouseenter", () => {
+      isPointerInTopZone = true;
+      syncHeaderState();
+    });
+  }
+
+  if (header) {
+    header.addEventListener("mouseenter", () => {
+      isPointerInTopZone = true;
+      syncHeaderState();
+    });
+    header.addEventListener("mouseleave", () => {
+      isPointerInTopZone = false;
+      scheduleHideIfNeeded();
+    });
+    header.addEventListener("focusin", syncHeaderState);
+    header.addEventListener("focusout", scheduleHideIfNeeded);
+  }
+
+  // Contact form mailto action
+  const contactForm = document.getElementById("contact-form");
+  const formStatus = document.getElementById("form-status");
+
+  if (contactForm) {
+    contactForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("contact-name").value.trim();
+      const email = document.getElementById("contact-email").value.trim();
+      const message = document.getElementById("contact-message").value.trim();
+
+      const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
+      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
+      window.location.href = `mailto:jomijoseph087@gmail.com?subject=${subject}&body=${body}`;
+
+      if (formStatus) {
+        formStatus.textContent = "Opening your email client...";
+      }
+      contactForm.reset();
+    });
+  }
+
+  syncHeaderState();
   resizeCanvas();
   updateTargetFromScroll();
   currentFrame = targetFrame;

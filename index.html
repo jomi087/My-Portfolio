@@ -3,24 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Folioblox — Creative Director</title>
+  <title>Jomi P.J — Full Stack Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <canvas id="sequence-canvas" aria-hidden="true"></canvas>
+  <div class="header-hover-zone" aria-hidden="true"></div>
 
   <div class="page-overlay">
-    <header class="site-header" id="home">
+    <header class="site-header" id="site-header">
       <div class="container header-inner">
-        <a href="#home" class="brand-logo">Folioblox</a>
+        <a href="#home" class="brand-logo">JOMI P.J</a>
 
         <nav class="site-nav" aria-label="Primary">
           <a href="#home" class="nav-link">Home</a>
           <a href="#about" class="nav-link">About</a>
-          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#resume" class="nav-link">Resume</a>
+          <a href="#services" class="nav-link">Services</a>
+          <a href="#portfolio" class="nav-link">Portfolio</a>
           <a href="#contact" class="pill-btn pill-btn--light">
             <span>Get in touch</span>
             <span class="pill-btn__icon" aria-hidden="true">
@@ -34,97 +37,131 @@
     </header>
 
     <main>
-      <section class="hero-section">
+      <!-- Hero -->
+      <section class="hero-section" id="home">
         <div class="container hero-inner">
           <div class="hero-main">
             <div class="hero-left">
-              <p class="hero-eyebrow">Hey, I'm a</p>
-              <h1 class="hero-title">Creative<br />Director</h1>
+              <p class="hero-eyebrow">Hey, I'm Jomi P.J</p>
+              <h1 class="hero-title">Full Stack<br />Developer</h1>
             </div>
 
             <div class="hero-right">
-              <h2 class="hero-subtitle">Great design should<br />feel invisible.</h2>
+              <h2 class="hero-subtitle">Curiosity Fuels<br />My Code.</h2>
               <p class="hero-description">
-                From logo to language, I build brands that<br />connect and convert.
+                Building production-oriented full-stack applications with React.js, TypeScript, Node.js, PostgreSQL, Docker, and AWS.
               </p>
             </div>
           </div>
 
-          <div class="services-strip">
-            <div class="service-item">
-              <span class="service-num">#01</span>
-              <span class="service-name">Brand Strategy</span>
+          <div class="highlights-strip">
+            <div class="highlight-item">
+              <span class="highlight-num">#01</span>
+              <span class="highlight-value">2+ Years</span>
+              <span class="highlight-name">Hands-on Development Experience</span>
             </div>
-            <div class="service-item">
-              <span class="service-num">#02</span>
-              <span class="service-name">Brand Identity Design</span>
+            <div class="highlight-item">
+              <span class="highlight-num">#02</span>
+              <span class="highlight-value">8+</span>
+              <span class="highlight-name">Projects</span>
             </div>
-            <div class="service-item">
-              <span class="service-num">#03</span>
-              <span class="service-name">Packaging Design</span>
+            <div class="highlight-item">
+              <span class="highlight-num">#03</span>
+              <span class="highlight-value">15+</span>
+              <span class="highlight-name">Technologies Used</span>
             </div>
-            <div class="service-item">
-              <span class="service-num">#04</span>
-              <span class="service-name">Creative Direction</span>
+            <div class="highlight-item">
+              <span class="highlight-num">#04</span>
+              <span class="highlight-value">11+</span>
+              <span class="highlight-name">API Integrations</span>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="brands-section" aria-label="Trusted brands">
-        <div class="container brands-inner">
-          <p class="brands-label">Trusted by Brands I've<br />Helped Shape</p>
+      <!-- Social Profiles Strip -->
+      <section class="profiles-section" aria-label="Developer profiles">
+        <div class="container profiles-inner">
+          <p class="profiles-label">Profiles &amp;<br />Code Repositories</p>
 
-          <ul class="brands-list">
-            <li class="brand-item">
-              <svg class="brand-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <circle cx="12" cy="12" r="7.5" stroke="currentColor" stroke-width="2.2" />
-              </svg>
-              <span>Supa Blox</span>
+          <ul class="profiles-list">
+            <li>
+              <a class="profile-link" href="https://github.com/Jomi087" target="_blank" rel="noopener noreferrer">
+                <svg class="profile-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                </svg>
+                <span>GitHub</span>
+              </a>
             </li>
-            <li class="brand-item">
-              <svg class="brand-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M5 5h14l-5.2 7L19 19H5l5.2-7L5 5Z" />
-              </svg>
-              <span>Hype Blox</span>
+            <li>
+              <a class="profile-link" href="https://www.linkedin.com/in/jomi-p-j-10a206200/" target="_blank" rel="noopener noreferrer">
+                <svg class="profile-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+                </svg>
+                <span>LinkedIn</span>
+              </a>
             </li>
-            <li class="brand-item">
-              <svg class="brand-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="2" />
-                <path d="M12 4a8 8 0 0 1 0 16V4Z" fill="currentColor" />
-              </svg>
-              <span>Frame Blox</span>
-            </li>
-            <li class="brand-item">
-              <svg class="brand-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <circle cx="9.5" cy="12" r="5.5" />
-                <circle cx="15" cy="12" r="5.5" fill-opacity="0.45" />
-              </svg>
-              <span>Ultra Blox</span>
+            <li>
+              <a class="profile-link" href="https://leetcode.com/u/jomijoseph/" target="_blank" rel="noopener noreferrer">
+                <svg class="profile-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0Zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382h-10.173Z" />
+                </svg>
+                <span>LeetCode</span>
+              </a>
             </li>
           </ul>
         </div>
       </section>
 
-      <section class="about-section" id="about">
+      <!-- About -->
+      <section class="section-block" id="about">
         <div class="container">
-          <div class="about-grid">
-            <div class="about-left">
-              <p class="section-eyebrow">Behind the Designs</p>
-              <h2 class="section-title">
-                Shaping<br />
-                Experiences That<br />
-                Make Life Simpler
-              </h2>
+          <div class="split-grid">
+            <div class="split-left">
+              <p class="section-eyebrow">About</p>
+              <h2 class="section-title">Cruise Lines<br />to Code Lines</h2>
+
+              <dl class="facts-grid">
+                <div class="fact-item">
+                  <dt>Birthday</dt>
+                  <dd>27 March 1999</dd>
+                </div>
+                <div class="fact-item">
+                  <dt>Age</dt>
+                  <dd>25</dd>
+                </div>
+                <div class="fact-item">
+                  <dt>Phone</dt>
+                  <dd>+91 7907728132</dd>
+                </div>
+                <div class="fact-item">
+                  <dt>Email</dt>
+                  <dd>jomijoseph087@gmail.com</dd>
+                </div>
+                <div class="fact-item">
+                  <dt>Place</dt>
+                  <dd>Kerala, India</dd>
+                </div>
+                <div class="fact-item">
+                  <dt>Education</dt>
+                  <dd>Graduated</dd>
+                </div>
+              </dl>
             </div>
 
-            <div class="about-right" id="contact">
+            <div class="split-right">
               <p class="about-lead">
-                I'm a product designer focused on building clean, intuitive interfaces that solve real-world problems.
+                My journey into technology began with curiosity. In 2008, I was fascinated by how devices like the Nokia 1600 worked, but without the knowledge to understand them, my questions remained unanswered. Years later, while working in the hospitality industry, I realized my true passion was learning &amp; building technology rather than simply using it.
+              </p>
+              <p class="about-body">
+                In 2024, I made the bold decision to transition into software development. Since then, I've built and deployed multiple production-oriented full-stack applications using React.js, TypeScript, Node.js, Express.js, MongoDB, PostgreSQL, Docker, AWS, and CI/CD. Along the way, I've implemented secure authentication, REST APIs, real-time communication with WebSockets, payment gateway integrations, Clean Architecture, and performance optimization techniques while continuously strengthening my problem-solving and software engineering skills.
+              </p>
+              <p class="about-closing">
+                Curiosity brought me here, and determination keeps me moving forward.
               </p>
 
-              <div class="about-cta-row">
-                <p class="about-cta-label">Let's Build Something<br />Meaningful Together</p>
+              <div class="cta-row">
+                <p class="cta-note">Currently focused on<br />Full Stack development.</p>
                 <a href="#contact" class="pill-btn pill-btn--accent">
                   <span>Get in touch</span>
                   <span class="pill-btn__icon" aria-hidden="true">
@@ -137,27 +174,495 @@
             </div>
           </div>
 
-          <div class="projects-grid" id="projects">
-            <article class="project-card">
-              <div class="project-card__meta">
-                <span class="project-card__tag">01 / Apparel Direction</span>
-                <h3 class="project-card__title">Monolith Outerwear</h3>
+          <!-- Interests -->
+          <div class="interests-block">
+            <p class="sub-eyebrow">Interests</p>
+            <div class="interests-list">
+              <span class="interest-pill">Innovation and Research</span>
+              <span class="interest-pill">Geopolitics</span>
+              <span class="interest-pill">Business News</span>
+              <span class="interest-pill">Singing &amp; Listening to Music</span>
+              <span class="interest-pill">Networking</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section class="section-block" id="services">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-eyebrow">Services</p>
+            <h2 class="section-title">My Services</h2>
+          </div>
+
+          <div class="three-col-grid">
+            <article class="glass-card">
+              <span class="card-num">#01</span>
+              <h3 class="card-title">Web Application Development</h3>
+              <p class="card-text">
+                Build scalable and secure web applications, covering frontend, backend, database design, API integration, authentication, deployment, and performance optimization.
+              </p>
+            </article>
+
+            <article class="glass-card">
+              <span class="card-num">#02</span>
+              <h3 class="card-title">Frontend Development</h3>
+              <p class="card-text">
+                Build responsive, modern, and user-friendly web interfaces using React.js, TypeScript, JavaScript, Tailwind CSS, Bootstrap, and shadcn/ui.
+              </p>
+            </article>
+
+            <article class="glass-card">
+              <span class="card-num">#03</span>
+              <h3 class="card-title">Backend Services</h3>
+              <p class="card-text">
+                Develop APIs for communication between the frontend and backend.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Resume -->
+      <section class="section-block" id="resume">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-eyebrow">Resume</p>
+            <h2 class="section-title">Professional Journey</h2>
+          </div>
+
+          <div class="resume-columns">
+            <div class="resume-col">
+              <h3 class="resume-col-title">Experience</h3>
+
+              <article class="glass-card timeline-card">
+                <div class="timeline-head">
+                  <h4 class="card-title">Junior Developer</h4>
+                  <span class="timeline-date">Sept 2026 – Oct 2026</span>
+                </div>
+                <p class="timeline-org">Backend Developer</p>
+                <ul class="timeline-list">
+                  <li>Developed and maintained backend applications primarily using NestJS and TypeScript.</li>
+                  <li>Built REST APIs, implemented business logic, and worked within a microservices architecture.</li>
+                  <li>Collaborated with frontend developers to resolve integration issues and ensure seamless functionality.</li>
+                </ul>
+              </article>
+
+              <article class="glass-card timeline-card">
+                <div class="timeline-head">
+                  <h4 class="card-title">Full Stack Developer</h4>
+                  <span class="timeline-date">May 2024 – May 2026</span>
+                </div>
+                <p class="timeline-org">Brototype Institute, Kochi</p>
+                <ul class="timeline-list">
+                  <li>Completed an intensive project-oriented Full Stack Development program focused on industry-standard software engineering practices.</li>
+                  <li>Built and deployed multiple production-oriented web applications using React.js, Node.js, Express.js, TypeScript, MongoDB, PostgreSQL, Docker, and AWS.</li>
+                  <li>Developed secure REST APIs, real-time applications using Socket.IO, authentication systems, and payment gateway integrations.</li>
+                  <li>Applied Clean Architecture, SOLID principles, Git workflows, CI/CD pipelines, and deployment best practices throughout development.</li>
+                </ul>
+              </article>
+
+              <article class="glass-card timeline-card">
+                <div class="timeline-head">
+                  <h4 class="card-title">Senior Steward</h4>
+                  <span class="timeline-date">2019 – 2024</span>
+                </div>
+                <p class="timeline-org">Marriott Hotels &bull; Novotel Hotels &bull; Carnival Cruise Line</p>
+                <ul class="timeline-list">
+                  <li>Delivered exceptional customer service in fast-paced hospitality environments.</li>
+                  <li>Developed strong communication, teamwork, leadership, and problem-solving skills.</li>
+                  <li>Managed guest interactions while maintaining high-quality service standards.</li>
+                </ul>
+              </article>
+            </div>
+
+            <div class="resume-col">
+              <h3 class="resume-col-title">Education</h3>
+
+              <article class="glass-card timeline-card">
+                <div class="timeline-head">
+                  <h4 class="card-title">Web Development Using MERN Stack</h4>
+                  <span class="timeline-date">May 2024 – May 2026</span>
+                </div>
+                <p class="timeline-org">Brototype Institute, Kochi</p>
+                <p class="card-text">
+                  Intensive project-based training focused on Full Stack Development, software engineering principles, and production-ready application development.
+                </p>
+              </article>
+
+              <article class="glass-card timeline-card">
+                <div class="timeline-head">
+                  <h4 class="card-title">B.Sc. Hotel Management &amp; Culinary Science</h4>
+                  <span class="timeline-date">July 2016 – April 2019</span>
+                </div>
+                <p class="timeline-org">St. Alphonsa College, Calicut University</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Technical Skills -->
+          <div class="skills-block">
+            <p class="sub-eyebrow">Technical Skills</p>
+            <div class="skills-grid">
+              <article class="glass-card skill-card">
+                <h4 class="skill-card-title">Frontend</h4>
+                <div class="tag-list">
+                  <span class="tag tag--primary">React.js</span>
+                  <span class="tag tag--primary">TypeScript</span>
+                  <span class="tag tag--primary">JavaScript (ES6+)</span>
+                  <span class="tag">Redux Toolkit</span>
+                  <span class="tag">HTML5</span>
+                  <span class="tag">CSS3</span>
+                  <span class="tag">Tailwind CSS</span>
+                  <span class="tag">Bootstrap</span>
+                  <span class="tag">shadcn/ui</span>
+                </div>
+              </article>
+
+              <article class="glass-card skill-card">
+                <h4 class="skill-card-title">Backend</h4>
+                <div class="tag-list">
+                  <span class="tag tag--primary">Node.js</span>
+                  <span class="tag tag--primary">Express.js</span>
+                  <span class="tag tag--primary">NestJS</span>
+                  <span class="tag tag--primary">REST APIs</span>
+                  <span class="tag">Socket.IO</span>
+                  <span class="tag">JWT Authentication</span>
+                  <span class="tag">Session Management</span>
+                  <span class="tag">EJS</span>
+                </div>
+              </article>
+
+              <article class="glass-card skill-card">
+                <h4 class="skill-card-title">Database</h4>
+                <div class="tag-list">
+                  <span class="tag tag--primary">MongoDB</span>
+                  <span class="tag tag--primary">PostgreSQL</span>
+                  <span class="tag">TypeORM</span>
+                  <span class="tag">pgvector</span>
+                  <span class="tag">Aggregation Pipeline</span>
+                </div>
+              </article>
+
+              <article class="glass-card skill-card">
+                <h4 class="skill-card-title">Cloud &amp; DevOps</h4>
+                <div class="tag-list">
+                  <span class="tag tag--primary">Docker</span>
+                  <span class="tag tag--primary">CI/CD</span>
+                  <span class="tag">AWS EC2</span>
+                  <span class="tag">Nginx</span>
+                  <span class="tag">Vercel</span>
+                  <span class="tag">Render</span>
+                </div>
+              </article>
+
+              <article class="glass-card skill-card">
+                <h4 class="skill-card-title">Architecture &amp; Design</h4>
+                <div class="tag-list">
+                  <span class="tag tag--primary">Clean Architecture</span>
+                  <span class="tag tag--primary">SOLID Principles</span>
+                  <span class="tag tag--primary">Microservices</span>
+                  <span class="tag">MVC Pattern</span>
+                  <span class="tag">Repository Pattern</span>
+                  <span class="tag">Dependency Injection</span>
+                </div>
+              </article>
+
+              <article class="glass-card skill-card">
+                <h4 class="skill-card-title">AI &amp; LLM Engineering</h4>
+                <div class="tag-list">
+                  <span class="tag tag--primary">RAG</span>
+                  <span class="tag tag--primary">MCP</span>
+                  <span class="tag tag--primary">OpenRouter</span>
+                  <span class="tag">OpenAI API</span>
+                  <span class="tag">Gemini API</span>
+                  <span class="tag">Vector Embeddings</span>
+                  <span class="tag">Semantic Search</span>
+                  <span class="tag">LLM Tool Calling</span>
+                </div>
+              </article>
+
+              <article class="glass-card skill-card">
+                <h4 class="skill-card-title">Tools &amp; Testing</h4>
+                <div class="tag-list">
+                  <span class="tag tag--primary">Git</span>
+                  <span class="tag tag--primary">GitHub</span>
+                  <span class="tag">Postman</span>
+                  <span class="tag">GitHub Actions</span>
+                  <span class="tag">Jest</span>
+                  <span class="tag">Supertest</span>
+                  <span class="tag">Vitest</span>
+                </div>
+              </article>
+
+              <article class="glass-card skill-card">
+                <h4 class="skill-card-title">Third-Party Integrations</h4>
+                <div class="tag-list">
+                  <span class="tag tag--primary">Stripe</span>
+                  <span class="tag tag--primary">Razorpay</span>
+                  <span class="tag">Firebase</span>
+                  <span class="tag">Cloudinary</span>
+                  <span class="tag">Ola Maps API</span>
+                  <span class="tag">OAuth 2.0</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Portfolio -->
+      <section class="section-block" id="portfolio">
+        <div class="container">
+          <div class="portfolio-top">
+            <div>
+              <p class="section-eyebrow">Portfolio</p>
+              <h2 class="section-title">My Works</h2>
+            </div>
+
+            <div class="filter-bar" role="tablist" aria-label="Filter projects">
+              <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+              <button type="button" class="filter-btn" data-filter="major">Major</button>
+              <button type="button" class="filter-btn" data-filter="labs">Labs</button>
+            </div>
+          </div>
+
+          <div class="projects-grid">
+            <article class="glass-card project-card" data-category="major">
+              <div class="project-preview">
+                <div class="project-preview__bar">
+                  <span class="project-badge">Major</span>
+                  <span class="project-index">01 / 04</span>
+                </div>
+                <div class="project-wireframe project-wireframe--fixora" aria-hidden="true">
+                  <div class="wf-header"><span></span><span></span><span></span></div>
+                  <div class="wf-split">
+                    <div class="wf-block wf-block--tall"></div>
+                    <div class="wf-stack">
+                      <div class="wf-line wf-line--accent"></div>
+                      <div class="wf-line"></div>
+                      <div class="wf-line wf-line--short"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-body">
+                <div class="project-card__head">
+                  <div>
+                    <span class="project-card__tag">Service Booking Platform</span>
+                    <h3 class="project-card__title">FixOra</h3>
+                  </div>
+                  <div class="project-links">
+                    <a href="https://fxora.shop/" target="_blank" rel="noopener noreferrer" class="project-action">Live &#8599;</a>
+                    <a href="https://github.com/jomi087/FixOra" target="_blank" rel="noopener noreferrer" class="project-action project-action--ghost">Code &#8599;</a>
+                  </div>
+                </div>
+                <p class="project-card__desc">
+                  A full-stack service booking platform that connects users with verified service providers, offering secure bookings, real-time chat, online payments, and role-based dashboards.
+                </p>
+                <div class="tag-list">
+                  <span class="tag">React</span>
+                  <span class="tag">Express.js</span>
+                  <span class="tag">MongoDB</span>
+                </div>
               </div>
             </article>
 
-            <article class="project-card">
-              <div class="project-card__meta">
-                <span class="project-card__tag">02 / Product Identity</span>
-                <h3 class="project-card__title">Aura Studio Audio</h3>
+            <article class="glass-card project-card project-card--offset" data-category="major">
+              <div class="project-preview">
+                <div class="project-preview__bar">
+                  <span class="project-badge">Major</span>
+                  <span class="project-index">02 / 04</span>
+                </div>
+                <div class="project-wireframe project-wireframe--fashion" aria-hidden="true">
+                  <div class="wf-header"><span></span><span></span><span></span></div>
+                  <div class="wf-cols">
+                    <div class="wf-block"></div>
+                    <div class="wf-block"></div>
+                    <div class="wf-block"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-body">
+                <div class="project-card__head">
+                  <div>
+                    <span class="project-card__tag">E-Commerce Platform</span>
+                    <h3 class="project-card__title">Fashion Feet</h3>
+                  </div>
+                  <div class="project-links">
+                    <a href="https://fashionfeet.store/" target="_blank" rel="noopener noreferrer" class="project-action">Live &#8599;</a>
+                    <a href="https://github.com/jomi087/E-commerce-Shoes-1st" target="_blank" rel="noopener noreferrer" class="project-action project-action--ghost">Code &#8599;</a>
+                  </div>
+                </div>
+                <p class="project-card__desc">
+                  A full-stack e-commerce platform for online footwear shopping, featuring secure authentication, product management, cart, wishlist, orders, Razorpay payments, and an admin dashboard.
+                </p>
+                <div class="tag-list">
+                  <span class="tag">EJS</span>
+                  <span class="tag">Express.js</span>
+                  <span class="tag">MongoDB</span>
+                </div>
               </div>
             </article>
 
-            <article class="project-card">
-              <div class="project-card__meta">
-                <span class="project-card__tag">03 / Packaging System</span>
-                <h3 class="project-card__title">Noir Botanicals</h3>
+            <article class="glass-card project-card" data-category="major">
+              <div class="project-preview">
+                <div class="project-preview__bar">
+                  <span class="project-badge">Major</span>
+                  <span class="project-index">03 / 04</span>
+                </div>
+                <div class="project-wireframe project-wireframe--nexora" aria-hidden="true">
+                  <div class="wf-header"><span></span><span></span><span></span></div>
+                  <div class="wf-chat">
+                    <div class="wf-bubble wf-bubble--left"></div>
+                    <div class="wf-bubble wf-bubble--right"></div>
+                    <div class="wf-bubble wf-bubble--left wf-bubble--wide"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-body">
+                <div class="project-card__head">
+                  <div>
+                    <span class="project-card__tag">AI Personal Assistant</span>
+                    <h3 class="project-card__title">Nexora</h3>
+                  </div>
+                  <div class="project-links">
+                    <a href="https://nexora-ashen-zeta-74.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-action">Live &#8599;</a>
+                    <a href="https://github.com/jomi087/nexora" target="_blank" rel="noopener noreferrer" class="project-action project-action--ghost">Code &#8599;</a>
+                  </div>
+                </div>
+                <p class="project-card__desc">
+                  A full-stack AI personal assistant featuring conversational AI, document-based question answering, semantic search, and dynamic tool execution through multiple external integrations.
+                </p>
+                <div class="tag-list">
+                  <span class="tag">React</span>
+                  <span class="tag">NestJS</span>
+                  <span class="tag">TypeScript</span>
+                  <span class="tag">PostgreSQL</span>
+                </div>
               </div>
             </article>
+
+            <article class="glass-card project-card project-card--offset" data-category="labs">
+              <div class="project-preview">
+                <div class="project-preview__bar">
+                  <span class="project-badge project-badge--labs">Labs</span>
+                  <span class="project-index">04 / 04</span>
+                </div>
+                <div class="project-wireframe project-wireframe--ott" aria-hidden="true">
+                  <div class="wf-header"><span></span><span></span><span></span></div>
+                  <div class="wf-hero-tile"></div>
+                  <div class="wf-cols">
+                    <div class="wf-mini"></div>
+                    <div class="wf-mini"></div>
+                    <div class="wf-mini"></div>
+                    <div class="wf-mini"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-body">
+                <div class="project-card__head">
+                  <div>
+                    <span class="project-card__tag">AI-Powered Movie Discovery</span>
+                    <h3 class="project-card__title">AI-Integrated OTT Platform</h3>
+                  </div>
+                  <div class="project-links">
+                    <a href="https://ott-platform-ai.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-action">Live &#8599;</a>
+                    <a href="https://github.com/jomi087/Netflix-Gpt-with-React" target="_blank" rel="noopener noreferrer" class="project-action project-action--ghost">Code &#8599;</a>
+                  </div>
+                </div>
+                <p class="project-card__desc">
+                  An AI-powered movie discovery platform that combines TMDB data with OpenAI and Gemini APIs to deliver personalized movie recommendations through a modern Netflix-inspired interface.
+                </p>
+                <div class="tag-list">
+                  <span class="tag">React</span>
+                  <span class="tag">Firebase</span>
+                  <span class="tag">OpenAI</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Get in Touch -->
+      <section class="section-block contact-section" id="contact">
+        <div class="container">
+          <div class="contact-layout">
+            <div class="contact-info">
+              <div class="contact-status">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span>Open to Work</span>
+              </div>
+
+              <p class="section-eyebrow">Get in Touch</p>
+              <h2 class="section-title contact-title">
+                Open to Full Stack<br />
+                Opportunities &amp;<br />
+                Collaborations.
+              </h2>
+
+              <p class="contact-subtitle">
+                Open to Full Stack Developer opportunities, freelance work, or just connecting &mdash; reach out directly.
+              </p>
+
+              <div class="contact-channels">
+                <a class="channel-row" href="mailto:jomijoseph087@gmail.com">
+                  <span class="channel-label">Email</span>
+                  <span class="channel-value">jomijoseph087@gmail.com &#8599;</span>
+                </a>
+                <a class="channel-row" href="tel:+917907728132">
+                  <span class="channel-label">Phone</span>
+                  <span class="channel-value">+91 7907728132 &#8599;</span>
+                </a>
+                <div class="channel-row">
+                  <span class="channel-label">Location</span>
+                  <span class="channel-value">Pathanamthitta, Kerala, India</span>
+                </div>
+              </div>
+
+              <div class="contact-socials">
+                <a class="social-chip" href="https://www.linkedin.com/in/jomi-p-j-10a206200/" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
+                <a class="social-chip" href="https://github.com/Jomi087" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+                <a class="social-chip" href="https://leetcode.com/u/jomijoseph/" target="_blank" rel="noopener noreferrer">LeetCode &#8599;</a>
+              </div>
+            </div>
+
+            <div class="glass-card contact-form-card">
+              <form class="contact-form" id="contact-form">
+                <div class="form-field">
+                  <label for="contact-name" class="field-label">01 / Your Name</label>
+                  <input id="contact-name" name="name" type="text" class="field-input" placeholder="Your name" required />
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-email" class="field-label">02 / Email Address</label>
+                  <input id="contact-email" name="email" type="email" class="field-input" placeholder="you@example.com" required />
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-message" class="field-label">03 / Message</label>
+                  <textarea id="contact-message" name="message" rows="4" class="field-input field-textarea" placeholder="Share a bit about your opportunity or project..." required></textarea>
+                </div>
+
+                <div class="form-footer">
+                  <span class="form-status" id="form-status" role="status" aria-live="polite"></span>
+                  <button type="submit" class="pill-btn pill-btn--accent form-submit">
+                    <span>Send Message</span>
+                    <span class="pill-btn__icon" aria-hidden="true">
+                      <svg viewBox="0 0 16 16" fill="none">
+                        <path d="M3.5 8h9m0 0L9 4.5M12.5 8 9 11.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </span>
+                  </button>
+                </div>
+              </form>
+            </div>
           </div>
         </div>
       </section>
