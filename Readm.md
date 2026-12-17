@@ -1,0 +1,1 @@
+This portfolio was built using HTML, CSS, and JavaScript, along with Bootstrap and a Bootstrap template.
