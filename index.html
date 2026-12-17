@@ -4,6 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Jomi P.J — Full Stack Developer</title>
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/images/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -116,7 +118,8 @@
       <!-- About -->
       <section class="section-block" id="about">
         <div class="container">
-          <div class="split-grid">
+          <div class="liquid-glass about-glass">
+            <div class="split-grid">
             <div class="split-left">
               <p class="section-eyebrow">About</p>
               <h2 class="section-title">Cruise Lines<br />to Code Lines</h2>
@@ -185,6 +188,7 @@
               <span class="interest-pill">Networking</span>
             </div>
           </div>
+          </div>
         </div>
       </section>
 
@@ -227,9 +231,19 @@
       <!-- Resume -->
       <section class="section-block" id="resume">
         <div class="container">
-          <div class="section-header">
-            <p class="section-eyebrow">Resume</p>
-            <h2 class="section-title">Professional Journey</h2>
+          <div class="section-header resume-top">
+            <div>
+              <p class="section-eyebrow">Resume</p>
+              <h2 class="section-title">Professional Journey</h2>
+            </div>
+            <a href="assets/resume/resume_v6.2.pdf" download="resume_v6.2.pdf" class="pill-btn pill-btn--accent" target="_blank" rel="noopener noreferrer">
+              <span>Download Resume</span>
+              <span class="pill-btn__icon" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none">
+                  <path d="M8 3.25v7.5m0 0L4.75 7.5M8 10.75l3.25-3.25M3.5 13h9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </a>
           </div>
 
           <div class="resume-columns">
@@ -431,20 +445,10 @@
           <div class="projects-grid">
             <article class="glass-card project-card" data-category="major">
               <div class="project-preview">
+                <img src="assets/images/projects/fixora.png" alt="FixOra — Service Booking Platform" class="project-preview__img" loading="lazy" />
                 <div class="project-preview__bar">
                   <span class="project-badge">Major</span>
                   <span class="project-index">01 / 04</span>
-                </div>
-                <div class="project-wireframe project-wireframe--fixora" aria-hidden="true">
-                  <div class="wf-header"><span></span><span></span><span></span></div>
-                  <div class="wf-split">
-                    <div class="wf-block wf-block--tall"></div>
-                    <div class="wf-stack">
-                      <div class="wf-line wf-line--accent"></div>
-                      <div class="wf-line"></div>
-                      <div class="wf-line wf-line--short"></div>
-                    </div>
-                  </div>
                 </div>
               </div>
 
@@ -472,17 +476,10 @@
 
             <article class="glass-card project-card project-card--offset" data-category="major">
               <div class="project-preview">
+                <img src="assets/images/projects/fashionfeet.png" alt="Fashion Feet — E-Commerce Platform" class="project-preview__img" loading="lazy" />
                 <div class="project-preview__bar">
                   <span class="project-badge">Major</span>
                   <span class="project-index">02 / 04</span>
-                </div>
-                <div class="project-wireframe project-wireframe--fashion" aria-hidden="true">
-                  <div class="wf-header"><span></span><span></span><span></span></div>
-                  <div class="wf-cols">
-                    <div class="wf-block"></div>
-                    <div class="wf-block"></div>
-                    <div class="wf-block"></div>
-                  </div>
                 </div>
               </div>
 
@@ -510,17 +507,10 @@
 
             <article class="glass-card project-card" data-category="major">
               <div class="project-preview">
+                <img src="assets/images/projects/nexora.png" alt="Nexora — AI Personal Assistant" class="project-preview__img" loading="lazy" />
                 <div class="project-preview__bar">
                   <span class="project-badge">Major</span>
                   <span class="project-index">03 / 04</span>
-                </div>
-                <div class="project-wireframe project-wireframe--nexora" aria-hidden="true">
-                  <div class="wf-header"><span></span><span></span><span></span></div>
-                  <div class="wf-chat">
-                    <div class="wf-bubble wf-bubble--left"></div>
-                    <div class="wf-bubble wf-bubble--right"></div>
-                    <div class="wf-bubble wf-bubble--left wf-bubble--wide"></div>
-                  </div>
                 </div>
               </div>
 
@@ -549,19 +539,10 @@
 
             <article class="glass-card project-card project-card--offset" data-category="labs">
               <div class="project-preview">
+                <img src="assets/images/projects/ott-platform.png" alt="AI-Integrated OTT Platform" class="project-preview__img" loading="lazy" />
                 <div class="project-preview__bar">
                   <span class="project-badge project-badge--labs">Labs</span>
                   <span class="project-index">04 / 04</span>
-                </div>
-                <div class="project-wireframe project-wireframe--ott" aria-hidden="true">
-                  <div class="wf-header"><span></span><span></span><span></span></div>
-                  <div class="wf-hero-tile"></div>
-                  <div class="wf-cols">
-                    <div class="wf-mini"></div>
-                    <div class="wf-mini"></div>
-                    <div class="wf-mini"></div>
-                    <div class="wf-mini"></div>
-                  </div>
                 </div>
               </div>
 
