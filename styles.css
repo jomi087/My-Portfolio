@@ -1425,6 +1425,7 @@ body {
 }
 
 .contact-title {
+  font-size: clamp(1.95rem, 3.5vw, 2.85rem);
   margin-bottom: 18px;
 }
 
@@ -1507,6 +1508,7 @@ a.channel-row:hover .channel-value {
 
 .contact-form-card {
   padding: 36px;
+  margin-top: 84px;
 }
 
 .contact-form {
@@ -1679,7 +1681,8 @@ a.channel-row:hover .channel-value {
     grid-template-columns: 1fr;
   }
 
-  .project-card--offset {
+  .project-card--offset,
+  .contact-form-card {
     margin-top: 0;
   }
 }
