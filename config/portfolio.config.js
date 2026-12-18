@@ -338,8 +338,8 @@ window.PORTFOLIO_CONFIG = {
     {
       title: "Nexora",
       tagline: "AI Personal Assistant",
-      category: "major",
-      badge: "Major",
+      category: "labs",
+      badge: "Labs",
       image: "assets/images/projects/nexora.png",
       imageAlt: "Nexora — AI Personal Assistant",
       liveUrl: "https://nexora-ashen-zeta-74.vercel.app/",
