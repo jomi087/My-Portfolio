@@ -725,8 +725,8 @@ body {
 
 .skills-orbital {
   position: relative;
-  width: clamp(300px, 46vh, 400px);
-  height: clamp(300px, 46vh, 400px);
+  width: clamp(320px, 50vh, 440px);
+  height: clamp(320px, 50vh, 440px);
   display: flex;
   align-items: center;
 }
@@ -762,7 +762,7 @@ body {
   z-index: 1;
   width: 66%;
   height: 66%;
-  margin-left: 7%;
+  margin-left: 5%;
   border-radius: 50%;
   display: flex;
   flex-direction: column;
@@ -787,8 +787,8 @@ body {
 }
 
 .orb-core__icon {
-  width: clamp(26px, 3.6vh, 34px);
-  height: clamp(26px, 3.6vh, 34px);
+  width: clamp(30px, 4.2vh, 40px);
+  height: clamp(30px, 4.2vh, 40px);
   color: var(--accent);
   flex-shrink: 0;
   filter: drop-shadow(0 0 10px rgba(255, 91, 31, 0.45));
@@ -802,7 +802,7 @@ body {
 .orb-core__title {
   margin: 0;
   max-width: 92%;
-  font-size: clamp(0.98rem, 2vh, 1.28rem);
+  font-size: clamp(1.15rem, 2.35vh, 1.55rem);
   font-weight: 800;
   line-height: 1.15;
   letter-spacing: -0.025em;
@@ -813,7 +813,7 @@ body {
 .orb-core__desc {
   margin: 0;
   max-width: 88%;
-  font-size: clamp(0.68rem, 1.25vh, 0.78rem);
+  font-size: clamp(0.78rem, 1.45vh, 0.9rem);
   line-height: 1.38;
   color: var(--text-secondary);
 }
@@ -835,7 +835,7 @@ body {
 
 .orb-core__counter {
   font-family: "JetBrains Mono", monospace;
-  font-size: 0.71rem;
+  font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.05em;
   color: var(--accent);
@@ -849,8 +849,8 @@ body {
 
 .dial-node {
   position: absolute;
-  width: 38px;
-  height: 38px;
+  width: 42px;
+  height: 42px;
   transform: translate(-50%, -50%);
   padding: 8px;
   border-radius: 50%;
@@ -1600,14 +1600,14 @@ a.channel-row:hover .channel-value {
   }
 
   .skills-orbital {
-    width: 300px;
-    height: 300px;
+    width: 320px;
+    height: 320px;
   }
 
   .orb-core {
-    width: 198px;
-    height: 198px;
-    margin-left: 21px;
+    width: 232px;
+    height: 232px;
+    margin-left: 12px;
     padding: 18px;
   }
 
