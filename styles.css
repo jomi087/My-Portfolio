@@ -373,7 +373,8 @@ body {
 }
 
 /* Glass Cards */
-.glass-card {
+.glass-card,
+.glass-panel {
   border-radius: 18px;
   padding: 28px;
   background: var(--glass-bg);
@@ -381,6 +382,9 @@ body {
   backdrop-filter: blur(3px);
   -webkit-backdrop-filter: blur(3px);
   text-shadow: 0 1px 10px rgba(0, 0, 0, 0.65);
+}
+
+.glass-card {
   transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
 }
 
@@ -656,7 +660,7 @@ body {
 
 .skills-scroll-track {
   position: relative;
-  height: 420vh;
+  height: 340vh;
 }
 
 .skills-sticky-stage {
